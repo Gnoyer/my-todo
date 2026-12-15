@@ -1,0 +1,14 @@
+{
+  "appName": "今日工作台",
+  "locations": ["武汉办公室", "居家办公", "出差"],
+  "scheduledTasks": [
+    { "project": "Hi Sunmi", "text": "18:00 Hi Sunmi 进展日会", "weekday": 2 },
+    { "project": "Hi Sunmi", "text": "18:00 Hi Sunmi 进展日会", "weekday": 3 },
+    { "project": "Hi Sunmi", "text": "18:00 Hi Sunmi 进展日会", "weekday": 4 },
+    { "project": "Hi Sunmi", "text": "18:00 Hi Sunmi 进展日会", "weekday": 5 },
+    { "project": "Hi Sunmi", "text": "18:00 Hi Sunmi 进展日会", "weekday": 6 },
+    { "project": "语音组件", "text": "17:15 语音组件 & HiSunmi 周会", "weekday": 5 }
+  ],
+  "commitMessagePrefix": "update:",
+  "defaultLanguage": "zh"
+}
