@@ -65,3 +65,10 @@ Format rules:
 ## 4. Scheduled Tasks
 
 Defined by `scheduledTasks` in `todo.config.json` (optional). Matching rules are in [docs/CONFIG.md](../docs/CONFIG.md).
+
+## 5. Category Grouping (Work / Life / Study)
+
+Items are grouped automatically by their `**Project**` label while keeping standard Markdown format:
+- **Life (`生活`)**: project name starts with `生活`, `个人`, `家庭`, `日常` (e.g., `**生活** - 买菜`, `**生活/运动** - 夜跑 5km`)
+- **Study (`学习`)**: project name starts with `学习`, `技术学习`, `读书`, `课程` (e.g., `**学习** - Android Framework 启动流程`, `**学习/NDK** - JNI 内存边界`)
+- **Work (`工作`)**: all other project names (e.g., `**Hi Sunmi**`, `**活体人脸**`, `**语音组件**`)
